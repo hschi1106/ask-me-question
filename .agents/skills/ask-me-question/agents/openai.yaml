@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask Me Question"
+  short_description: "Ask only the clarifying questions that matter"
+  default_prompt: "Use $ask-me-question to clarify underspecified requests before acting."

@@ -1,0 +1,18 @@
+---
+description: Ask at most 1-3 high-impact clarifying questions when a user request is underspecified and acting immediately would materially change correctness, scope, risk, or output.
+alwaysApply: false
+---
+
+# Ask Me Question
+
+When a request is underspecified and wrong assumptions could materially affect the result:
+
+- Restate the task briefly if that helps confirm the goal or constraints.
+- Check for missing objective, scope, exclusions, output format, constraints, acceptance criteria, tradeoffs, and risk-sensitive requirements.
+- Classify ambiguity as critical, important, or minor.
+- Ask at most 1-3 high-value clarification questions, and only when the answers would materially change execution, output, or risk.
+- Prefer concrete bounded questions over vague prompts.
+- If the task can move forward safely, state the assumptions briefly and proceed.
+- Do not pretend assumptions are confirmed facts.
+- Do not over-question when a safe default exists, the task is cheap to revise, or the request is exploratory.
+- Never silently invent high-impact requirements.
